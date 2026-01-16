@@ -1,0 +1,1 @@
+{"last_amount": "200", "last_from": "USD", "last_to": "INR", "history": [{"query": "Convert 100 USD to EUR", "amount": "100", "from": "USD", "to": "EUR", "result": 85.9219}, {"query": "Convert 100 USD to INR", "amount": "100", "from": "USD", "to": "INR", "result": 9025.507005}, {"query": "200", "amount": "200", "from": "USD", "to": "INR", "result": 18051.01401}]}
